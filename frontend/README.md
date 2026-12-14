@@ -1,3 +1,31 @@
+## AI Dental Copilot Frontend
+
+### A React Native and Expo-based mobile application providing an intuitive interface for oral cancer detection, patient questionnaire submission, AI-powered dental insights, and intelligent dentist recommendations.
+
+### 📂 Folder and File Description
+
+| Folder/File | Description |
+|---|---|
+| `app/` | Contains the application's screens and navigation routes using Expo Router. |
+| `about.tsx` | Displays information about the AI Dental Copilot application. |
+| `dentist.tsx` | Displays dentist recommendations. |
+| `details.tsx` | Handles patient details and questionnaire information. |
+| `index.tsx` | Serves as the application's home screen. |
+| `_layout.tsx` | Defines the root layout and navigation configuration. |
+| `report.tsx` | Displays oral health analysis and detection reports. |
+| `assets/` | Stores images, icons, splash screens, and custom fonts. |
+| `constants/` | Contains reusable constants and theme configurations. |
+| `data/` | Stores static application data. |
+| `hooks/` | Contains reusable React hooks for theme and color scheme management. |
+| `scripts/` | Contains project utility scripts. |
+| `types/` | Defines TypeScript types and interfaces. |
+| `validation/` | Contains form validation schemas. |
+| `app.json` | Defines Expo application configuration. |
+| `eas.json` | Contains Expo Application Services (EAS) build configuration. |
+| `package.json` | Lists project dependencies and available scripts. |
+| `tsconfig.json` | Configures TypeScript compiler options. |
+| `eslint.config.js` | Defines code quality and linting rules. |
+
 ## Features
 
 - AI-Powered Analysis: Upload dental images for instant AI analysis
