@@ -9,7 +9,7 @@
 - Since the backend is hosted on the free tier of Render, the server may spin down after periods of inactivity.
 - To use the app, please spin up the server first by visiting this link: https://ai-dental-copilot.onrender.com
 - When you see JSON object data displayed in the browser, it means the server is active.
-- After that, you can open the app(https://drive.google.com/file/d/1o-tj0gZp2NsyIAIVCIz80V1LdKulUBm0/view) and try all features seamlessly.
+- After that, you can open the app(https://drive.google.com/file/d/1UrlwTNmoPLuixCxsLk7PUbW4u8-ZNbLs/view?usp=drive_link) and try all features seamlessly.
 
 ## Note:-
 
@@ -17,4 +17,4 @@
 
 ## Contact
 
-### If you have any questions or need assistance, please email us at: enmuhammadfarooq@gmail.com
+### If you have any questions or need assistance, please email us at: enmfarooq@gmail.com
